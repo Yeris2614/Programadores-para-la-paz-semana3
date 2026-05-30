@@ -1,0 +1,13 @@
+Llevar un registro de cambios con herramientas 
+como Git es muy fundamental porque actua como 
+el salvavidas de cualquier proyecto de 
+software. En el dia a dia del desarrollo, es
+completamente normal cometer errores o que un
+codigo nuevo rompa algo que ya funcionaba;
+Tener un historial detallado nos permite viajar
+en el tiempo y regresar a una version estable 
+sin perder dias de trabajo. Ademas cuando se 
+trabaja en equipo Git es el puente que evita
+que el codigo de un programador pise o borre 
+el de otro. Permitiendo que todos trabajen 
+paralelo y de forma ordenada.

@@ -1,0 +1,14 @@
+Repositorio: Es la carpeta central o el 
+almacen digital donde se guarda absolutamente
+todo el proyecto. 
+
+commit: Es el equivalente a tomarle una foto o 
+hacerle el guardado rapido, del estadonactual
+de tu codigo. Y sirve para registrar un avance 
+importante en el historial del proyecto
+dejando guardada de forma permanente esa 
+version por si necesitas regresar a ella despues
+
+push: Es la accion de subir y guardar todos los
+cambios que guardastes locamente en la 
+computadora asia el servidor remoto en la nube.
